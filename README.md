@@ -1,5 +1,15 @@
 # Integral Exercises
 
+## Contents
+
+1. [[#Basic Integrals A (1628–1810)|Basic Integrals A (1628–1810)]]
+2. [[#Basic Integrals B (1811–1865)|Basic Integrals B (1811–1865)]]
+3. [[#Rational Fractions A (1866 - 1890)|Rational Fractions A (1866 - 1890)]]
+4. [[#Rational Fractions B]]
+5. [[#Trigonometric Functions]]
+
+---
+
 ## Basic Integrals A (1628–1810)
 
 | Number | Problem                                                             | Date       | Answer                                                                           | Solution                                                                             | Notes                                                                                      |
@@ -66,17 +76,28 @@
 
 ## Rational Fractions A (1866 - 1890)
 
-| Number | Problem                                               | Date       | Answer | Notes                                               |
-| ------ | ----------------------------------------------------- | ---------- | ------ | --------------------------------------------------- |
-| 1866   | $$\int \frac{2x + 3}{(x - 2 )(x + 5)} \ dx$$          | 02-12-2026 |        |                                                     |
-| 1868   | $$\int \frac{x^{10} \ dx}{x^2 + x - 2}$$              | 04-12-2026 |        | Tedious long division; maybe there is a better way? |
-| 1871   | $$\int \frac{x \ dx}{x^3 - 3x + 2}$$                  | 05-12-2026 |        |                                                     |
-| 1873   | $$\int \left( \frac{x}{x^2 - 3x + 2} \right)^2 \ dx$$ | 06-12-2026 |        |                                                     |
-| 1874   | $$\int \frac{dx}{(x+1)(x+2)^2(x+3)^3}$$               | 07-12-2026 |        | The most tedious so far                             |
-| 1876   | $$\int \frac{x^2 + 5x + 4}{x^4 + 5x^2 + 4} \ dx$$     |            |        |                                                     |
-| 1880   | $$\int \frac{dx}{x ( 1+x)(1 + x+ x^2)}$$              |            |        |                                                     |
-| 1881   | $$\int \frac{dx}{x^3 + 1}$$                           |            |        |                                                     |
-| 1882   | $$\int \frac{x \ dx}{x^3 - 1}$$                       |            |        |                                                     |
-| 1883   | $$\int \frac{dx}{x^4 - 1}$$                           |            |        |                                                     |
-| 1886   | $$\int \frac{dx}{x^6 + 1}$$                           |            |        |                                                     |
-| 1887   | $$\int \frac{dx}{(1+x)(1+x^2)(1+x^3)}$$               |            |        |                                                     |
+| Number | Problem                                               | Date       | Answer                                                                              | Notes                                               |
+| ------ | ----------------------------------------------------- | ---------- | ----------------------------------------------------------------------------------- | --------------------------------------------------- |
+| 1866   | $$\int \frac{2x + 3}{(x - 2 )(x + 5)} \ dx$$          | 02-12-2026 |                                                                                     |                                                     |
+| 1868   | $$\int \frac{x^{10} \ dx}{x^2 + x - 2}$$              | 04-12-2026 |                                                                                     | Tedious long division; maybe there is a better way? |
+| 1871   | $$\int \frac{x \ dx}{x^3 - 3x + 2}$$                  | 05-12-2026 |                                                                                     |                                                     |
+| 1873   | $$\int \left( \frac{x}{x^2 - 3x + 2} \right)^2 \ dx$$ | 06-12-2026 |                                                                                     |                                                     |
+| 1874   | $$\int \frac{dx}{(x+1)(x+2)^2(x+3)^3}$$               | 07-12-2026 |                                                                                     | The most tedious so far                             |
+| 1876   | $$\int \frac{x^2 + 5x + 4}{x^4 + 5x^2 + 4} \ dx$$     | 07-12-2026 | [1876 - Answer](Answers%20and%20Solutions/Rational%20Fractions%20A/Answers/1876.md) | Finally got it right on the first try               |
+| 1880   | $$\int \frac{dx}{x ( 1+x)(1 + x+ x^2)}$$              | 07-12-2026 | [1880 - Answer](Answers%20and%20Solutions/Rational%20Fractions%20A/Answers/1880.md) |                                                     |
+| 1881   | $$\int \frac{dx}{x^3 + 1}$$                           | 07-12-2026 | [1881 - Answer](Answers%20and%20Solutions/Rational%20Fractions%20A/Answers/1881.md) |                                                     |
+| 1882   | $$\int \frac{x \ dx}{x^3 - 1}$$                       | 07-12-2026 | [1882 - Answer](Answers%20and%20Solutions/Rational%20Fractions%20A/Answers/1882.md) |                                                     |
+| 1883   | $$\int \frac{dx}{x^4 - 1}$$                           | 07-12-2026 | [1883 - Answer](Answers%20and%20Solutions/Rational%20Fractions%20A/Answers/1883.md) |                                                     |
+| 1886   | $$\int \frac{dx}{x^6 + 1}$$                           |            |                                                                                     |                                                     |
+| 1887   | $$\int \frac{dx}{(1+x)(1+x^2)(1+x^3)}$$               |            |                                                                                     |                                                     |
+
+## Rational Fractions B
+
+| Number | Problem                                               | Date       | Answer                                                                              | Notes                                               |
+| ------ | ----------------------------------------------------- | ---------- | ----------------------------------------------------------------------------------- | --------------------------------------------------- |
+
+## Trigonometric Functions
+
+| Number | Problem                                     | Date | Answer | Notes           |
+| ------ | ------------------------------------------- | ---- | ------ | --------------- |
+| Ext. 1 | $$\int \frac{1 - \tan x}{1 - \sin x} \ dx$$ |      |        | External source |
